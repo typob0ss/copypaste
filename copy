@@ -1,0 +1,1 @@
+python -c "from pathlib import Path; p=Path('lab03_12.py'); p.write_bytes(p.read_bytes().decode('cp1251').encode('utf-8'))"
